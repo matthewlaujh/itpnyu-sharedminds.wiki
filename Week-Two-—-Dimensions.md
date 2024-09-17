@@ -25,3 +25,9 @@ _Use ML to make conjuring rather than traveling the important verb of your appli
 
 ***
 **Making Response:**<br><br>
+
+Continued from last week's interface, I added machine learning to it (following what Dano showed in class) so that the thought would reply with follow-up questions of the thought, which is what usually happens to me.
+
+Sorry no video for now, I have it ready but something's up with my azure storage account so I could not upload it.
+
+![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/39e6e3871fbda05d01d3a6eb01f3ef05ec07260e/week2/week2.png)
