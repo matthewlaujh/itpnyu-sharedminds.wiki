@@ -9,7 +9,7 @@ _This week we will start working with Machine Learning. As we will learn, it is 
 **Writing Response:**<br><br>
 While I'm still trying to understand the concept of consciousness and what it is to me, if we think of everything as a simulacra, does the hallucination start when we're born and begin consciouness or when we start to have our initial thoughts. My thoughts I'm not sure how to classify them but they're not quite time or space? At least not in the sense of chronology or location but more like my assigned space mentally, they all occupy some part of my mind but they're not drawn from a specific time or space.
 
-Just a thought that I had the other day in class while the VR conversation and why I get VR fatigue whenever I try VR experiences is very much because of the continuous flow of 3D space.
+Just a thought that I had the other day in class while the VR conversation and why I get VR fatigue whenever I try VR experiences is very much because of the continuous flow of 3D space. I've never really thought of that or put it to words but that discussion helped me contextualized it and understand why.
 
 Did a quick skim through of Hoffman’s ITP and I thought it was interesting how it could relate to interfaces and a quick thought came to mind about the recent rage about generative interfaces. If we think of Hoffman’s ITP, as stages, the first mentions of the initial thought around desktop icons being simple icons that hide complexity for ease of use, just like how we see an Apple as an object and not molecules and atoms as mentioned by Hoffman, it’s interesting to think that this is the current state of interfaces where reality is being shown in some form of simulacra just as how it’s described by Hoffman. 
 
