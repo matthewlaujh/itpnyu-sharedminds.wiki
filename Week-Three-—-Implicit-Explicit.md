@@ -18,6 +18,6 @@ I like to think about the multiple modes of thinking about design, based on my u
 ***
 **Making Response:**<br><br>
 
-[Link to live site](https://matthewlaujh.github.io/itpnyu-sharedminds/week3/index.html)(Replicate might be a little slow so give it some time)
+[Link to live site](https://matthewlaujh.github.io/itpnyu-sharedminds/week3/index.html) (Replicate might be a little slow so give it some time)
 
 Made the responses a JSON object so that the thoughts could be stored. Also now users can answer back to the thoughts and continue to interact with it while also thinking about other thoughts. I think that conceptually this kind of makes sense, I mean I'm always answering my thoughts and moving forward with them while still addressing other thoughts. I thought about adding a way to cycle through each "thought and response" but I think it's more "realistic" that you kind of just forget how you ended up there as you continue to interact with it further.
