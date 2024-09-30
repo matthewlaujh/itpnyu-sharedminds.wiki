@@ -13,4 +13,4 @@ _Time is the feeling of change and one of the few things that his hard to doubt.
 
 Added Firebase to store the JSON objects, I know last week I said it was "realistic" when you forgot your thoughts, but maybe it's more realistic that they're stored away somewhere in the cloud of your mind? Maybe after implementing logins next week, it could interesting to see how we can maybe access just certain thoughts at a time, but that's an idea for next week.
 
-![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/1dd32d99b8c0f159bc17e02636d2c122f29fcfcb/week4/thoughts.png)
+![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/0966a715fe1de30766dcd42f157c8049451d477f/week4/thoughts.png)
