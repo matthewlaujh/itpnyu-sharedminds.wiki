@@ -7,3 +7,5 @@
 ### [Week Three — Implicit/Explicit](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Three-%E2%80%94-Implicit-Explicit)
 
 ### [Week Four — Time](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Four-%E2%80%94-Time)
+
+### [Week Five — Social](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Five-%E2%80%94-Social)
