@@ -9,3 +9,5 @@
 ### [Week Four — Time](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Four-%E2%80%94-Time)
 
 ### [Week Five — Social](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Five-%E2%80%94-Social)
+
+### [Week Six — Search](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Five-%E2%80%94-Social)
