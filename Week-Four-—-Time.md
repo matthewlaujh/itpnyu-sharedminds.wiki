@@ -15,7 +15,7 @@ Other people are definitely trying to determine my next thought, not to link bac
 My thoughts should never be public, twitter (x) was the worst thing ever to be invented hahaha just kidding not really, I guess getting into real or fake social media life is a whole other thing but I guess in this sense are memories thoughts? Are they interchangeable or are they complimentary to each other. I think (social) media is a good way of sharing memories but horrible for sharing thoughts. But they don’t even have to be digital media, I don’t even want to write my thoughts down on paper. So what does that say about my thoughts. Do I just have good memories but bad thoughts?
 
 ***
-_**Writing Assignment:**<br><br>_
+_**Making Assignment:**<br><br>_
 
 _Record some of your arrangements. Perhaps allow a user to use a digital dollhouse, comic book or a google doc. Can you record a sequence of things? Set up firebase to record and recall a description of the scene. See if you can put the JSON descriptions of your scene that you made last week into Firebase._
 
