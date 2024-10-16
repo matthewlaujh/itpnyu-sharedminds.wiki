@@ -25,6 +25,13 @@ All that said there's actually one social media that I kinda liked the concept o
 And then there is basically every kind of social media out there right now, just the other day I think Justine was telling me about how she was somewhere and someone was pitching an AI algorithmic social media that reads your Spotify feed and then matches you with people or something like that and I'm just like why. Not that I want social medias to be monopolized by big tech but having just Instagram is kinda enough for me at this point I really don't see myself using anything else. So it's really hard to think of a social media to design. But maybe an interesting one could be something that you can blog on it or write points about a topic then it matches you with someone with an opposing view and you could hash it out with them to find some common ground or arrange a fight (to the death). Although this just sounds like a very bad idea considering internet trolls and cyberbullying, but it could also help people talk about issues?
 
 ***
+**Making Assignment:**<br><br>
+
+_Try out this new capability of you have of being able to compare two creations and get a measurement of how alike they are. If your application is multi-user, allow people to find people who are like them or not like them. Maybe add a search button to your application. Try using embeddings model and then give an interface to depict how “close” different creations are to each other. Alternatively you can try structuring your data in JSON and using queries in Firebase._
+
+***
+
+***
 **Making Response:**<br><br>
 
 [Link to live site](https://matthewlaujh.github.io/itpnyu-sharedminds/week6/index.html)
