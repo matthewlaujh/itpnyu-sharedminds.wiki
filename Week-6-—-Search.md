@@ -31,7 +31,6 @@ _Try out this new capability of you have of being able to compare two creations 
 
 ***
 
-***
 **Making Response:**<br><br>
 
 [Link to live site](https://matthewlaujh.github.io/itpnyu-sharedminds/week6/index.html)
