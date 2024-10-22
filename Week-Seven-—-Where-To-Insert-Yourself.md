@@ -19,10 +19,6 @@ _Try to find an interesting notebook and run it in Google Colab. In the progress
 
 **Making Response:**<br><br>
 
-[Link to live site](https://matthewlaujh.github.io/itpnyu-sharedminds/week6/index.html)
+Went a different way with making this week — slight deviation of the assignment. I decided to experiment with running and training models locally on my MacBook using huggingface's built-in functions to do it.
 
-Rehashed an idea that I've explored before regarding thought spiral at least visually. Before ITP I worked on a [project that visualizes the thought spiral that happens in your head](https://matthewlaujh.com/Hey-What-s-Up-2022). Wanted to use embeddings in a different way here, I thought of using it to generate layout for text as a visualization of thought. I thought the look of the overlapping text I had in my thought spiral project would be nice to explore here to see how related are your thoughts to a central theme (I prototyped with my blog posts for this). So how it works would be you give it a theme and then your thoughts on them then it would use the cosine similarity embedding values to determine the y position of the text from the theme and also the raw vector embedding values to determine the line height of each line from each other to see how close they are from each other and also the opacity to see when they overlap with each other. Also it requires login and saving these thoughts to the database (might build this out into a final project).
-
-Also I tried to make it so that the opacity affected each word specifically but it didn't let me piece the sentences back together, it always rendered them separately cause I made each one an array and nested array for the sentence, so might take a second stab at this to try to figure that out.
-
-(P.S Sorry this made me realize I write my thoughts as long run-on sentences, realised that might make it harder for you to read my posts)
+Running a model went pretty simple; it was just downloading the model and running a couple of lines of code in a Python notebook. Training a model was more complicated. The [original documentation](https://huggingface.co/docs/diffusers/tutorials/basic_training) was set up for PCs with GPUs so I had to dig through the documentation [on other functions written by hugging face just to find a line that says "--cpu" and "device = torch.device("mps") if torch.backends.mps.is_available() else torch.device("cpu")"](https://huggingface.co/docs/accelerate/en/usage_guides/mps) to get it to work.
