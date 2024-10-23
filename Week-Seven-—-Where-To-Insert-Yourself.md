@@ -29,3 +29,32 @@ _Try to find an interesting notebook and run it in Google Colab. In the progress
 Went a different way with making this week — slight deviation of the assignment. I decided to experiment with running and training models locally on my MacBook using huggingface's built-in functions to do it.
 
 Running a model went pretty simple; it was just downloading the model and running a couple of lines of code in a Python notebook. Training a model was more complicated. The [original documentation](https://huggingface.co/docs/diffusers/tutorials/basic_training) was set up for PCs with GPUs so I had to dig through the documentation [on other functions written by hugging face just to find a line that says "--cpu" and "device = torch.device("mps") if torch.backends.mps.is_available() else torch.device("cpu")"](https://huggingface.co/docs/accelerate/en/usage_guides/mps) to get it to work.
+
+Loading Stable Diffusion Locally
+![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/ff5fefef8c638d936d255d460006ba664c7f1956/week7/documentation/loading_model.png)
+
+Running Stable Diffusion Locally
+![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/ff5fefef8c638d936d255d460006ba664c7f1956/week7/documentation/using_model.png)
+
+First attempt to train a model following huggingface's tutorial I only did 5 epoch so the results were kinda bad but I wanted a quick result, this took 18 minutes to run.
+![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/ff5fefef8c638d936d255d460006ba664c7f1956/week7/documentation/training_model.png)
+
+Second attempt to train a model I ran 50 epochs as suggested in their code example and it gave the ideal results. This time it took 85 minutes to train the model.
+![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/ff5fefef8c638d936d255d460006ba664c7f1956/week7/documentation/training_model-2.png)
+
+![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/ff5fefef8c638d936d255d460006ba664c7f1956/week7/documentation/training_model-3.png)
+
+Feeling a little more confident I found the script to create datasets and tried creating a model with photos from a trip to Japan a couple years back.
+
+![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/ff5fefef8c638d936d255d460006ba664c7f1956/week7/documentation/dataset.png)
+
+Results were iffy but I think if I did more epochs training it would be better but I don't have time to run it now, maybe I'll run it overnight. Smaller dataset took 50minutes this time.
+
+![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/ff5fefef8c638d936d255d460006ba664c7f1956/week7/documentation/training_model-5.png)
+
+![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/ff5fefef8c638d936d255d460006ba664c7f1956/week7/documentation/training_model-4.png)
+
+Also this is the first time I've seen my computer struggle and fans started to turn on
+![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/ff5fefef8c638d936d255d460006ba664c7f1956/week7/documentation/activitymonitor.png)
+
+![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/115b67d4ebd9349e6e7c58b137401f71ac195367/week7/documentation/activitymonitor-2.png)
