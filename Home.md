@@ -12,4 +12,4 @@
 
 ### [Week Six — Search](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Six-%E2%80%94-Search)
 
-### [Week Seven — Where To Insert Yourself (Level)](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Seven-%E2%80%94-Where-To-Insert-Yourself)
+### [Week Seven — Level (Where To Insert Yourself)](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Seven-%E2%80%94-Level)
