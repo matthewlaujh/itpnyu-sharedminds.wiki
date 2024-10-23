@@ -11,3 +11,6 @@
 ### [Week Five — Social](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Five-%E2%80%94-Social)
 
 ### [Week Six — Search](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Six-%E2%80%94-Search)
+
+### [Week Seven — Where To Insert Yourself
+](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Six-%E2%80%94-Search)
