@@ -17,7 +17,7 @@ Foer was talking about remembering and feats of remembering and what I like in a
 
 Never quite liked the minority report interface, maybe just the "screen" stuff, it always looked like there was too much going on, but I get the design choices because of the time and trends of the time it was designed. And it's gotten a lot more complex in film with like iron man and stuff where it's 3D you can go into it and it fits around you and stuff and that's cool but is that what we need in daily life? These feel so much like edge cases, maybe engineering or healthcare but not everyday use? But hand interfaces were quite interesting at some point, and they're getting more sophisticated in recent years, but don't you think that there's a lot to remember? I never tried these hand interfaces so  just speaking from assumptions but I guess Apple tried with their spatial computing interface and discrete motions, which makes it easier (in a sense) to do more with less but is that limiting that "3D space" that you have to work with? Don't have an answer on this until I get to try them. But don't get me started on the joystick controllers that other VR headsets have to work with I really hate those, I'd rather risk carpal tunnel working with a trackpad slouched on my couch. This video was from 14 years ago and what they showed was impressive but where has it led, do we see anyone really working with this kind of interface? Correct me if I'm wrong but I don't think so. It's just kind of excessive, and maybe less is more, or maybe we've just moved on to trying to use voice.
 
-
+Metaphors, metaphors are interesting but for me, at least in writing I still use them but more often than not I try to stay away from them I find them "fluffy" to some extent, maybe it's the slight journalism experience I had and how I was trained to stick to the facts and not fluff it up. When I used to write sports articles my editor would usually just say "too much fluff — reduce" and what he meant was to cut the metaphors. Which at that point I was just out of high school (equivalent) and we were taught creative writing and how to tell stories with more words to vividly build out the narrative, but switching to journalism, at least where I did it, it was mostly frowned upon. And that relates to the conversation in class the other day where we talked about what is the truth and that's why I said the truth is telling the important fact in the least possible words. And this has stuck to me even though now I think of myself as somewhat an artist. I write my bio the same way, my project descriptions in the same way, and when I go to museum and galleries and start reading the descriptions, I see a lot of fluff in the writing and that makes me not want to read it. But that's art right to some extent, wrapping in fluffy words and selling the idea. Maybe that's why I'll never be a successful artist. I read those wall texts and think this could've been a paragraph, "you made me read 500 words to say what 30 could". A funny thing amongst my friends here is that when I speak they say "why many words when few words can", because of my "singlish" way of speaking — Singlish is Colloquial Singaporean English. It's an amalgamation of many languages from the region with english and when I speak I slip in different languages into a sentence and speak "efficiently" with as few words as possible. Another running joke we have is when I speak to other Singaporeans on the floor, the Singlish slips out stronger than usual and more importantly we speak at Singlish speed and usually people can't follow our conversation, I preface those conversations with "sorry but I'm gonna speak at singlish speed for a bit" just to prime them to try to keep up because a lot of singlish is made from inferences and shared context, which I believe many other languages have too. But since moving to America what (bugs me) not really bugs but is more of a thought I always have is, not to be rude but why are you talking so much, like I get what you're saying, I have a reply ready but I still have to wait 8 more words for you to finish your sentence. I enjoy the conversations but I'm always just waiting for you to finish your sentence.
 
 ***
 _**Making Assignment:**<br><br>_
@@ -27,36 +27,3 @@ _How can your computer interface expose more dimensions than swipe up ,down left
 ***
 
 **Making Response:**<br><br>
-
-Went a different way with making this week — slight deviation of the assignment. I decided to experiment with running and training models locally on my MacBook using huggingface's built-in functions to do it.
-
-Running a model went pretty simple; it was just downloading the model and running a couple of lines of code in a Python notebook. Training a model was more complicated. The [original documentation](https://huggingface.co/docs/diffusers/tutorials/basic_training) was set up for PCs with GPUs so I had to dig through the documentation [on other functions written by hugging face just to find a line that says "--cpu" and "device = torch.device("mps") if torch.backends.mps.is_available() else torch.device("cpu")"](https://huggingface.co/docs/accelerate/en/usage_guides/mps) to get it to work.
-
-Loading Stable Diffusion Locally
-![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/ff5fefef8c638d936d255d460006ba664c7f1956/week7/documentation/loading_model.png)
-
-Running Stable Diffusion Locally
-![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/ff5fefef8c638d936d255d460006ba664c7f1956/week7/documentation/using_model.png)
-
-First attempt to train a model following huggingface's tutorial I only did 5 epoch so the results were kinda bad but I wanted a quick result, this took 18 minutes to run.
-![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/ff5fefef8c638d936d255d460006ba664c7f1956/week7/documentation/training_model.png)
-
-Second attempt to train a model I ran 50 epochs as suggested in their code example and it gave the ideal results. This time it took 85 minutes to train the model. I also concurrently ran this on a google colab notebook and that took about 75 minutes to train the same thing, although I think I have not found the way to utilize the silicon GPU and ram of my MacBook yet so it's not exactly optimized, will have to look into this further. 
-![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/ff5fefef8c638d936d255d460006ba664c7f1956/week7/documentation/training_model-2.png)
-
-![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/ff5fefef8c638d936d255d460006ba664c7f1956/week7/documentation/training_model-3.png)
-
-Feeling a little more confident I found the script to create datasets and tried creating a model with photos from a trip to Japan a couple years back.
-
-![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/ff5fefef8c638d936d255d460006ba664c7f1956/week7/documentation/dataset.png)
-
-Results were iffy but I think if I did more epochs training it would be better but I don't have time to run it now, maybe I'll run it overnight. Smaller dataset took 50 minutes this time.
-
-![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/ff5fefef8c638d936d255d460006ba664c7f1956/week7/documentation/training_model-5.png)
-
-![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/ff5fefef8c638d936d255d460006ba664c7f1956/week7/documentation/training_model-4.png)
-
-Also this is the first time I've seen my computer struggle and fans started to turn on
-![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/ff5fefef8c638d936d255d460006ba664c7f1956/week7/documentation/activitymonitor.png)
-
-![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/115b67d4ebd9349e6e7c58b137401f71ac195367/week7/documentation/activitymonitor-2.png)
