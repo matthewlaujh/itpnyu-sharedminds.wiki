@@ -13,3 +13,5 @@
 ### [Week Six — Search](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Six-%E2%80%94-Search)
 
 ### [Week Seven — Level (Where To Insert Yourself)](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Seven-%E2%80%94-Level)
+
+### [Week Eigth — Distillation](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Eight-%E2%80%94-Distillation)
