@@ -27,3 +27,12 @@ _How can your computer interface expose more dimensions than swipe up ,down left
 ***
 
 **Making Response:**<br><br>
+
+Since going down the rabbit hole of realizing I can train my own models on my laptop, I kinda just went along with it again this week but with more images hoping to see what I could get out of them. I also experimented with different epochs, 50, 100, 150 and with more training the sample images started to look better. Also tried this time with a much larger dataset of 676 images.
+
+![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/main/week8/documentation/50epoch.png)
+![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/main/week8/documentation/50epoch-2.png)
+![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/main/week8/documentation/100epoch.png)
+![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/main/week8/documentation/100epoch-2.png)
+![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/main/week8/documentation/150epoch.png)
+![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/main/week8/documentation/150epoch-2.png)
