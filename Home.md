@@ -16,6 +16,6 @@
 
 ### [Week Eigth — Distillation](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Eight-%E2%80%94-Distillation)
 
-### [Week Nine — Spatial}(https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Nine-%E2%80%94-Spatial)
+### [Week Nine — Spatial](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Nine-%E2%80%94-Spatial)
 
-## [Week Ten — Manifesto]()
+### [Week Ten — Manifesto]()
