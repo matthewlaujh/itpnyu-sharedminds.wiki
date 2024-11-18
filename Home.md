@@ -15,3 +15,7 @@
 ### [Week Seven — Level (Where To Insert Yourself)](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Seven-%E2%80%94-Level)
 
 ### [Week Eigth — Distillation](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Eight-%E2%80%94-Distillation)
+
+### [Week Nine — Spatial}(https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Nine-%E2%80%94-Spatial)
+
+## [Week Ten — Manifesto]()
