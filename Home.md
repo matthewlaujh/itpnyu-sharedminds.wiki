@@ -18,7 +18,7 @@
 
 ### [Week Nine — Spatial](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Nine-%E2%80%94-Spatial)
 
-### [Week Ten — Manifesto]()
+### [Week Ten — Manifesto](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Ten-%E2%80%94-Manifesto)
 
 ### [Week Eleven — Research](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Eleven-%E2%80%94-Research)
 
