@@ -22,7 +22,7 @@
 
 ### [Week Eleven — Research]()
 
-### [Week Twelve — Proof of Concept]()
+### [Week Twelve — Proof of Concept](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Twelve-%E2%80%94-Proof-of-Concept)
 
 ### [Week Thirteen — Reactions](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Thirteen-%E2%80%94-Reactions)
 
