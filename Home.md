@@ -26,4 +26,4 @@
 
 ### [Week Thirteen — Reactions](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Thirteen-%E2%80%94-Reactions)
 
-### [Week Fourteen — Final Project Documentation]()
+### [Week Fourteen — Final Project Documentation](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Fourteen-%E2%80%94-Final-Project-Documentation)
