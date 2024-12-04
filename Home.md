@@ -20,7 +20,7 @@
 
 ### [Week Ten — Manifesto]()
 
-### [Week Eleven — Research]()
+### [Week Eleven — Research](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Eleven-%E2%80%94-Research)
 
 ### [Week Twelve — Proof of Concept](https://github.com/matthewlaujh/itpnyu-sharedminds/wiki/Week-Twelve-%E2%80%94-Proof-of-Concept)
 
