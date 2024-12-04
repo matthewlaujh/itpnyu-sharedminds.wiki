@@ -17,6 +17,8 @@ Thought Bullpen keeps your thoughts warm while you work on other things. Through
 
 The way I think in my head, I have this subconscious way of sorting my thoughts and prioritizing them, but through doing that sometimes(many times) I forget what a thought was for it to come back way too late. I also thought it was an interesting machine to not have an LLM solve your problems or progress a thought much further, but to have it just keep it warm enough where you can re-enter that "conversation" with yourself at any point and possible have new thoughts come out of it or just move it along.
 
+Code is in this repo.
+
 ![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/53f8029fe1de2c430981de97dad20f38f23a6d13/final/documentation/thoughtBullpen.png)
 
 ![](https://github.com/matthewlaujh/itpnyu-sharedminds/blob/53f8029fe1de2c430981de97dad20f38f23a6d13/final/documentation/thoughtBullpen2.png)
